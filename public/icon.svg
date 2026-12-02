@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#BEE6EE" />
+      <stop offset="62%" stop-color="#FFFDF5" />
+      <stop offset="100%" stop-color="#DDF0C2" />
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#74B45E" />
+      <stop offset="100%" stop-color="#4D883D" />
+    </linearGradient>
+    <linearGradient id="berry" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F24B59" />
+      <stop offset="100%" stop-color="#CC2936" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed storybook sunlit sky background -->
+  <rect width="512" height="512" rx="96" fill="url(#sky)" />
+
+  <!-- Soft rolling meadow hill at bottom -->
+  <path d="M0 368 Q150 326 286 356 T512 348 L512 512 L0 512 Z" fill="url(#hill)" />
+
+  <!-- Cute golden stars in upper sky -->
+  <path d="M108 110 L116 130 L138 132 L121 146 L126 168 L108 156 L90 168 L95 146 L78 132 L100 130 Z"
+        fill="#FBBF24" stroke="#4A3525" stroke-width="6" stroke-linejoin="round" />
+  <path d="M406 102 L413 119 L431 121 L417 133 L421 151 L406 141 L391 151 L395 133 L381 121 L399 119 Z"
+        fill="#FBBF24" stroke="#4A3525" stroke-width="6" stroke-linejoin="round" />
+
+  <!-- Pip's floppy bunny ears peeking cheerfully behind the strawberry emblem -->
+  <g transform="translate(202, 168) rotate(-18)">
+    <ellipse cx="0" cy="-34" rx="34" ry="82" fill="#F7E9D7" stroke="#4A3525" stroke-width="14" />
+    <ellipse cx="0" cy="-30" rx="17" ry="52" fill="#F7B6C2" />
+  </g>
+  <g transform="translate(310, 168) rotate(18)">
+    <ellipse cx="0" cy="-34" rx="34" ry="82" fill="#F7E9D7" stroke="#4A3525" stroke-width="14" />
+    <ellipse cx="0" cy="-30" rx="17" ry="52" fill="#F7B6C2" />
+  </g>
+
+  <!-- Plump storybook strawberry centerpiece -->
+  <path d="M256 420 C138 352 132 198 256 218 C380 198 374 352 256 420 Z"
+        fill="url(#berry)" stroke="#4A3525" stroke-width="15" stroke-linejoin="round" />
+
+  <!-- Strawberry shine -->
+  <ellipse cx="204" cy="284" rx="16" ry="34" transform="rotate(-18 204 284)" fill="rgba(255,255,255,0.34)" />
+
+  <!-- Golden strawberry seeds -->
+  <ellipse cx="212" cy="276" rx="7" ry="11" fill="#FDE68A" />
+  <ellipse cx="300" cy="276" rx="7" ry="11" fill="#FDE68A" />
+  <ellipse cx="256" cy="306" rx="7" ry="11" fill="#FDE68A" />
+  <ellipse cx="222" cy="344" rx="7" ry="11" fill="#FDE68A" />
+  <ellipse cx="290" cy="344" rx="7" ry="11" fill="#FDE68A" />
+  <ellipse cx="256" cy="374" rx="7" ry="11" fill="#FDE68A" />
+
+  <!-- Leafy green strawberry crown -->
+  <path d="M174 220 Q222 248 256 202 Q290 248 338 220 Q296 172 256 194 Q216 172 174 220 Z"
+        fill="#4D9B45" stroke="#4A3525" stroke-width="13" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,6 @@
+{
+  "name": "Pip's Berry Hop",
+  "description": "A cheerful storybook meadow game for kids — help Pip the bunny catch falling berries, bounce for golden stars, and hop over rolling pinecones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
